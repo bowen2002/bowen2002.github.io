@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Langbiao Mou · Data Science Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fc;
+      --fg: #23263a;
+      --accent: #4464e6;
+      --muted: #5a5f7a;
+      --card: #ffffff;
+      --shadow: rgba(35, 38, 58, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --fg: #f0f2ff;
+        --accent: #7c8dff;
+        --muted: #b1b7d9;
+        --card: #1c2030;
+        --shadow: rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+    }
+
+    header {
+      padding: 4rem 1.5rem 2.5rem;
+      background: linear-gradient(135deg, rgba(68, 100, 230, 0.95), rgba(105, 152, 255, 0.8));
+      color: #fff;
+    }
+
+    .profile {
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .avatar {
+      width: min(220px, 38vw);
+      height: min(220px, 38vw);
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 18px 30px -20px rgba(0, 0, 0, 0.4);
+    }
+
+    header h1 {
+      font-size: clamp(2.3rem, 3vw + 1.2rem, 3.4rem);
+      margin: 0 0 0.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin: 0.25rem 0;
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 980px;
+      margin: -60px auto 3rem;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 2.25rem 2rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 18px 30px -20px var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 1.5rem;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .item {
+      margin-bottom: 1.75rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1.2rem;
+      color: var(--fg);
+    }
+
+    .item .meta {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    ul.highlights {
+      padding-left: 1.1rem;
+      margin: 0;
+    }
+
+    ul.highlights li {
+      margin-bottom: 0.5rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .skills-grid div {
+      background: rgba(68, 100, 230, 0.08);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+    }
+
+    #contact .contact-grid {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    #contact .contact-grid a,
+    #contact .contact-grid span {
+      display: block;
+      padding: 0.85rem 1.05rem;
+      border-radius: 12px;
+      background: rgba(68, 100, 230, 0.08);
+      color: var(--fg);
+      font-weight: 500;
+      text-align: center;
+    }
+
+    #contact .contact-grid a:hover,
+    #contact .contact-grid a:focus {
+      text-decoration: none;
+      background: rgba(68, 100, 230, 0.16);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      section {
+        padding: 1.75rem 1.4rem;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="profile">
+      <img src="WechatIMG607.jpg" alt="Portrait of Langbiao Mou" class="avatar" />
+      <div>
+        <h1>Langbiao Mou</h1>
+        <p>Graduate Student · Data Scientist in Training · LLM Agents & Biomedical AI Enthusiast</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <span>Allston, MA 02134</span>
+        <a href="tel:+18579199441">857-919-9441</a>
+        <a href="mailto:bowenmou6@gmail.com">bowenmou6@gmail.com</a>
+        <a href="https://github.com/bowen2002" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/langbiao-mou-761b99384/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="Langbiao Mou resume.docx" target="_blank" rel="noreferrer">Resume (DOCX)</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I'm a data science graduate student at Boston University with hands-on experience building machine learning
+        solutions for financial forecasting, NLP, and geospatial analytics. I love translating raw data into stories,
+        powerful visuals, and production-ready insights.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <h3>Boston University</h3>
+        <div class="meta">M.S. in Data Science · Expected May 2026 · Boston, MA</div>
+      </div>
+      <div class="item">
+        <h3>American University</h3>
+        <div class="meta">A.S. in Data Science · January 2020 · Washington, DC</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <h3>Engine Group, Research Institute, Zhejiang University</h3>
+        <div class="meta">Data Analysis Intern · July 2025</div>
+        <ul class="highlights">
+          <li>Ran large-scale analytics and sentiment modeling on TikTok data to surface engagement drivers and inform product positioning.</li>
+          <li>Applied regression, ensemble learning, and deep learning models to financial datasets to strengthen stock price forecasting strategies.</li>
+          <li>Built a BERT-based NER pipeline for solar product classification, labeling 70+ posts and 13k comments to benchmark rule-based vs. deep learning approaches.</li>
+          <li>Delivered a 15% F1-score lift for product recognition by combining semantic modeling with domain-specific dictionaries.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="item">
+        <h3>Stock Market Prediction</h3>
+        <div class="meta">Machine Learning & Data Science · January 2024</div>
+        <ul class="highlights">
+          <li>Explored financial market behaviors and built predictive models using linear methods, random forests, boosting, kernel techniques, and deep learning.</li>
+          <li>Used Python and Jupyter for iterative feature engineering, experimentation, and model evaluation.</li>
+          <li>Benchmarked forecasting pipelines with an emphasis on statistical rigor and compute efficiency.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>Crime Sense: A Crime Risk Explorer</h3>
+        <div class="meta">R Shiny Application · April 2025</div>
+        <ul class="highlights">
+          <li>Developed an interactive dashboard to explore national and state-level U.S. crime trends from 2013–2023.</li>
+          <li>Implemented dynamic filtering and data export tools to help users drill down and reuse curated datasets.</li>
+          <li>Integrated Plotly, Leaflet, and DT to deliver responsive visualizations and actionable geospatial insights.</li>
+          <li>Customized the UI with Bootswatch themes and adaptive controls for a scalable, user-friendly experience.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>
+          <strong>Programming</strong>
+          <p>Python, R, SQL, C++</p>
+        </div>
+        <div>
+          <strong>Data Science</strong>
+          <p>Machine Learning, Deep Learning, NLP, Statistical Modeling, Visualization</p>
+        </div>
+        <div>
+          <strong>Tools & Libraries</strong>
+          <p>scikit-learn, PyTorch, TensorFlow, pandas, ggplot2, Shiny, Tableau</p>
+        </div>
+        <div>
+          <strong>Other</strong>
+          <p>Git, Jupyter, Excel, VS Code</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Langbiao Mou. Built with curiosity and plenty of data.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
